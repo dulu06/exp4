@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  h1 {
+    color: #333;
+  }
+  
+  .gallery {
+    margin: 20px auto;
+  }
+  
+  #mainImage {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  }
+  
+  .thumbnails {
+    margin-top: 20px;
+  }
+  
+  .thumbnails img {
+    width: 100px;
+    height: 70px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: transform 0.2s, border 0.2s;
+  }
+  
+  .thumbnails img:hover {
+    transform: scale(1.1);
+    border: 2px solid #007bff;
+  }
+  
